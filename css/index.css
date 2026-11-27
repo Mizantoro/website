@@ -211,6 +211,9 @@ button {
 #chemistry_project:hover {
     box-shadow: 4px 4px 12px #37b634;
 }
+#stalin_project:hover {
+    box-shadow: 4px 4px 12px #545454;
+}
 #social_media {
     display: flex;
     flex-direction: column;

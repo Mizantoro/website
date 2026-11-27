@@ -494,7 +494,8 @@ const projects = [
     "Pendulum",
     "Chemistry-Crafter",
     "Generator-Wypowiedzi-JKM",
-    "Generator-Wypowiedzi-Janusza-Kowalskiego"
+    "Generator-Wypowiedzi-Janusza-Kowalskiego",
+    "Stalin-Sort"
 ];
 
 document.getElementById("terminal_input").addEventListener("keydown", function(event) {
