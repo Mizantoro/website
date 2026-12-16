@@ -241,6 +241,7 @@ window.addEventListener("scroll", async function scroll() {
 
 window.onload = async function () {
     keepCallingGaben();
+    chooseSeason();
 
     const data = new FormData();
     data.append("views", "1");
