@@ -4,10 +4,15 @@
     <title>Mizantoro</title>
     <link rel="stylesheet" href="css/index.css">
     <link rel="stylesheet" href="css/snow.css">
+    <link rel="stylesheet" href="css/pheonix.css">
     <link rel="icon" href="media/pictures/Meta/favicon.ico" type="image/x-icon">
     <meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
+<audio id="headshot" src="media/audio/phoenix/headshot.mp3"></audio>
+<audio id="deploying" src="media/audio/phoenix/deploying.mp3"></audio>
+<audio id="flash_audio" src="media/audio/phoenix/flashbang.mp3"></audio>
+
 <!-- SEASONS -->
 <div id="snow-container"></div>
 
@@ -81,9 +86,8 @@
 <div class="button_container">
     <button onclick="window.location.href='#web_projects';">Web Projects</button>
     <button onclick="window.open('me/index.html', '_blank')">Contact</button>
+    <button onclick="window.open('network/index.html', '_blank')">Network</button>
     <button onclick="window.open('Download-Center/index.html', '_blank')">Download Center</button>
-    <button onclick="window.open('Minecraft/index.html', '_blank')">Minecraft</button>
-    <button onclick="window.open('https://cloud.mizantoro.net', '_blank')">Cloud</button>
 </div>
 
 <!-- PROJECTS -->
@@ -184,6 +188,11 @@
     <img id="eye" src="media/pictures/index/eye/eye.svg" alt="Eye" onclick="clickOnEye()">
 </div>
 
+<img id="phoenix" src="media/pictures/index/phoenix/pheonix.png">
+<img id="flashbang" src="media/pictures/index/phoenix/flashbang.png">
+<div id="white_flash"></div>
+
+
 <!-- FOOTER -->
 <div id="footer">
     <p id="footer_paragraph">
@@ -195,5 +204,6 @@
 <script src="js/away.js"></script>
 <script src="me/js/callGaben.js"></script>
 <script src="js/seasons.js"></script>
+<script src="js/pheonix.js"></script>
 </body>
 </html>

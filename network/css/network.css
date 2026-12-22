@@ -1,0 +1,152 @@
+:root {
+    --background-color: #090909;
+    --background-color-higher: #121212;
+    --text-color: #fff;
+    --text-no-change: #fff;
+}
+::-moz-selection { /* Code for Firefox */
+    color: var(--background-color);
+    background-color: var(--text-color);
+}
+::selection {
+    color: var(--background-color);
+    background-color: var(--text-color);
+}
+html {
+    scroll-behavior: smooth;
+}
+html body {
+    margin: 0;
+    background-color: var(--background-color);
+}
+body {
+    overflow-x: hidden;
+}
+* {
+    font-family: 'Lexend', sans-serif;
+    color: var(--text-color);
+    overflow-x: hidden;
+}
+a {
+    cursor: pointer;
+}
+p {
+    font-size: 20px;
+    text-align: center;
+}
+h1 {
+    font-size: 60px;
+    margin-top: 10px;
+}
+h2 {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+img {
+    border-radius: 38px;
+}
+li {
+    font-size: 20px;
+}
+button {
+    cursor: pointer;
+    user-select: none;
+}
+#welcome {
+    background-color: var(--background-color-higher);
+    width: 100%;
+    height: 240px;
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+    padding-top: 16px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+#welcome h1 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: white;
+}
+#welcome h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: white;
+}
+#welcome h3, h4, a {
+    color: white;
+}
+.tile {
+    width: 400px;
+    height: 200px;
+    background-color: var(--background-color-higher);
+    border-radius: 40px;
+    border: 2px solid var(--text-color);
+    padding: 20px;
+}
+.tile p{
+    margin: 24px;
+    display: block;
+    text-align: center;
+}
+.tile a {
+    font-size: 20px;
+    margin: 24px;
+    text-align: center;
+    display: block;
+    text-decoration: none;
+}
+.tile h2 {
+    margin: 10px;
+}
+.tile-link {
+    text-decoration: none;
+    color: inherit;
+    overflow: hidden;
+    transition: 0.2s;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.tile {
+    cursor: pointer;
+    overflow: hidden;
+    transition: 0.2s;
+}
+.tile-link:hover .tile {
+    font-size: 20px;
+    transform: scale(1.005);
+    box-shadow: 2px 2px 6px var(--text-color);
+}
+.tile-link:hover .active {
+    transform: scale(1);
+}
+#tile_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+#footer {
+    background-color: var(--background-color-higher);
+    width: 100%;
+    height: 100px;
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    left: 0;
+    margin-top: 60px;
+}
+#footer_paragraph {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
